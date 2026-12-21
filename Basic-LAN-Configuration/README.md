@@ -1,1 +1,1 @@
-My first LAN project
+My First LAN Project
